@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shuvo & Tisha Wedding</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+    body{
+        margin:0;
+        font-family: 'Playfair Display', serif;
+        background: linear-gradient(#140028,#22003d);
+        color:white;
+        text-align:center;
+        overflow:hidden;
+    }
+
+    h1{
+        font-size:60px;
+        margin-top:120px;
+        color:#ffd27f;
+    }
+
+    h2{
+        font-size:28px;
+        font-weight:300;
+    }
+
+    .date{
+        font-size:22px;
+        margin-top:20px;
+        opacity:.8;
+    }
+
+    .btn{
+        margin-top:40px;
+        padding:18px 45px;
+        font-size:20px;
+        border:none;
+        border-radius:40px;
+        background: linear-gradient(45deg,#ffb347,#ff5e7e);
+        color:white;
+        cursor:pointer;
+        box-shadow:0 0 25px rgba(255,120,120,.6);
+        transition:.3s;
+    }
+
+    .btn:hover{
+        transform:scale(1.1);
+    }
+
+    /* Star animation */
+    .star{
+        position:absolute;
+        width:3px;
+        height:3px;
+        background:white;
+        animation:twinkle 3s infinite;
+    }
+
+    @keyframes twinkle{
+        0%{opacity:0}
+        50%{opacity:1}
+        100%{opacity:0}
+    }
+
+    .music{
+        position:fixed;
+        right:20px;
+        bottom:20px;
+        background:#ff8c7a;
+        border-radius:50%;
+        padding:15px;
+        cursor:pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>শুভ বিবাহ</h2>
+<h1>Shuvo & Tisha</h1>
+<h2>শুভ ❤️ তিশা</h2>
+
+<div class="date">৩১ মে ২০২৫ • পাকুন্দিয়া, কিশোরগঞ্জ</div>
+
+<button class="btn" onclick="rsvp()">আমন্ত্রণ গ্রহণ করুন</button>
+
+<!-- Music -->
+<audio id="song" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music" onclick="playMusic()">🎵</div>
+
+<script>
+function rsvp(){
+    window.open("https://forms.gle/", "_blank");
+}
+
+function playMusic(){
+    document.getElementById("song").play();
+}
+
+// Create stars
+for(let i=0;i<80;i++){
+    let star=document.createElement("div");
+    star.className="star";
+    star.style.top=Math.random()*100+"vh";
+    star.style.left=Math.random()*100+"vw";
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shuvo & Tisha Wedding</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+    body{
+        margin:0;
+        font-family: 'Playfair Display', serif;
+        background: linear-gradient(#140028,#22003d);
+        color:white;
+        text-align:center;
+        overflow:hidden;
+    }
+
+    h1{
+        font-size:60px;
+        margin-top:120px;
+        color:#ffd27f;
+    }
+
+    h2{
+        font-size:28px;
+        font-weight:300;
+    }
+
+    .date{
+        font-size:22px;
+        margin-top:20px;
+        opacity:.8;
+    }
+
+    .btn{
+        margin-top:40px;
+        padding:18px 45px;
+        font-size:20px;
+        border:none;
+        border-radius:40px;
+        background: linear-gradient(45deg,#ffb347,#ff5e7e);
+        color:white;
+        cursor:pointer;
+        box-shadow:0 0 25px rgba(255,120,120,.6);
+        transition:.3s;
+    }
+
+    .btn:hover{
+        transform:scale(1.1);
+    }
+
+    /* Star animation */
+    .star{
+        position:absolute;
+        width:3px;
+        height:3px;
+        background:white;
+        animation:twinkle 3s infinite;
+    }
+
+    @keyframes twinkle{
+        0%{opacity:0}
+        50%{opacity:1}
+        100%{opacity:0}
+    }
+
+    .music{
+        position:fixed;
+        right:20px;
+        bottom:20px;
+        background:#ff8c7a;
+        border-radius:50%;
+        padding:15px;
+        cursor:pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>শুভ বিবাহ</h2>
+<h1>Shuvo & Tisha</h1>
+<h2>শুভ ❤️ তিশা</h2>
+
+<div class="date">৩১ মে ২০২৫ • পাকুন্দিয়া, কিশোরগঞ্জ</div>
+
+<button class="btn" onclick="rsvp()">আমন্ত্রণ গ্রহণ করুন</button>
+
+<!-- Music -->
+<audio id="song" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music" onclick="playMusic()">🎵</div>
+
+<script>
+function rsvp(){
+    window.open("https://forms.gle/", "_blank");
+}
+
+function playMusic(){
+    document.getElementById("song").play();
+}
+
+// Create stars
+for(let i=0;i<80;i++){
+    let star=document.createElement("div");
+    star.className="star";
+    star.style.top=Math.random()*100+"vh";
+    star.style.left=Math.random()*100+"vw";
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shuvo & Tisha Wedding</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+    body{
+        margin:0;
+        font-family: 'Playfair Display', serif;
+        background: linear-gradient(#140028,#22003d);
+        color:white;
+        text-align:center;
+        overflow:hidden;
+    }
+
+    h1{
+        font-size:60px;
+        margin-top:120px;
+        color:#ffd27f;
+    }
+
+    h2{
+        font-size:28px;
+        font-weight:300;
+    }
+
+    .date{
+        font-size:22px;
+        margin-top:20px;
+        opacity:.8;
+    }
+
+    .btn{
+        margin-top:40px;
+        padding:18px 45px;
+        font-size:20px;
+        border:none;
+        border-radius:40px;
+        background: linear-gradient(45deg,#ffb347,#ff5e7e);
+        color:white;
+        cursor:pointer;
+        box-shadow:0 0 25px rgba(255,120,120,.6);
+        transition:.3s;
+    }
+
+    .btn:hover{
+        transform:scale(1.1);
+    }
+
+    /* Star animation */
+    .star{
+        position:absolute;
+        width:3px;
+        height:3px;
+        background:white;
+        animation:twinkle 3s infinite;
+    }
+
+    @keyframes twinkle{
+        0%{opacity:0}
+        50%{opacity:1}
+        100%{opacity:0}
+    }
+
+    .music{
+        position:fixed;
+        right:20px;
+        bottom:20px;
+        background:#ff8c7a;
+        border-radius:50%;
+        padding:15px;
+        cursor:pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>শুভ বিবাহ</h2>
+<h1>Shuvo & Tisha</h1>
+<h2>শুভ ❤️ তিশা</h2>
+
+<div class="date">৩১ মে ২০২৫ • পাকুন্দিয়া, কিশোরগঞ্জ</div>
+
+<button class="btn" onclick="rsvp()">আমন্ত্রণ গ্রহণ করুন</button>
+
+<!-- Music -->
+<audio id="song" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music" onclick="playMusic()">🎵</div>
+
+<script>
+function rsvp(){
+    window.open("https://forms.gle/", "_blank");
+}
+
+function playMusic(){
+    document.getElementById("song").play();
+}
+
+// Create stars
+for(let i=0;i<80;i++){
+    let star=document.createElement("div");
+    star.className="star";
+    star.style.top=Math.random()*100+"vh";
+    star.style.left=Math.random()*100+"vw";
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
